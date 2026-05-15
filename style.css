@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #9bd4f6 0%, #f5f7fb 55%, #ffffff 100%);
+  color: #17233d;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.container {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: clamp(2rem, 4vw, 3rem);
+  letter-spacing: -0.05em;
+}
+
+.subtitle {
+  margin: 0 0 24px;
+  color: #485f7a;
+}
+
+.game-board {
+  display: grid;
+  gap: 20px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(87, 101, 129, 0.14);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 22px 70px rgba(59, 91, 130, 0.12);
+}
+
+.monito {
+  margin: 0;
+  white-space: pre;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.92rem;
+  line-height: 1.1;
+  color: #26334f;
+}
+
+.info {
+  margin-top: 18px;
+}
+
+.lives {
+  margin: 0 0 12px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.word {
+  margin: 0;
+  font-size: 1.6rem;
+  letter-spacing: 0.18em;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.message {
+  margin: 0;
+  padding: 16px;
+  border-radius: 16px;
+  background: #eef6ff;
+  color: #1f3c70;
+  font-size: 1rem;
+}
+
+.letters {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(40px, 1fr));
+  gap: 10px;
+}
+
+.letter-button {
+  border: 1px solid #d3dce9;
+  border-radius: 12px;
+  background: white;
+  color: #22324c;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 12px 0;
+  cursor: pointer;
+  transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+}
+
+.letter-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  border-color: #7da9ff;
+}
+
+.letter-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.button {
+  border: none;
+  border-radius: 14px;
+  background: #3f79ff;
+  color: white;
+  padding: 14px 20px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: filter 0.15s ease;
+}
+
+.button:hover {
+  filter: brightness(1.05);
+}
+
+@media (min-width: 720px) {
+  .game-board {
+    grid-template-columns: 1fr 1fr;
+  }
+}

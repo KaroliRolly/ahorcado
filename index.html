@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahorcado</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Ahorcado</h1>
+    <p class="subtitle">Adivina la fruta secreta antes de quedarte sin vidas.</p>
+
+    <section class="game-board">
+      <div class="card">
+        <pre id="monito" class="monito"></pre>
+        <div class="info">
+          <p id="lives" class="lives"></p>
+          <p id="word" class="word"></p>
+        </div>
+      </div>
+
+      <div class="card controls">
+        <p id="message" class="message">Haz clic en una letra para jugar.</p>
+        <div id="letters" class="letters"></div>
+        <button id="restart" class="button">Reiniciar juego</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
